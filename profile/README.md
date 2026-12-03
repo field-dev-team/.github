@@ -1,7 +1,12 @@
-# 현장개발단
+<p align="center">
+  <img src="https://raw.githubusercontent.com/field-dev-team/.github/main/profile/logo.png" width="140" alt="현장개발단 로고">
+</p>
 
-현장의 반복 확인 작업을 비전 AI와 웹으로 덜어 주는 팀입니다.
-충청권 특화산업 연계 ICT 현장적용 프로젝트에 참여하고 있습니다.
+<h1 align="center">현장개발단</h1>
+
+<p align="center"><b>현장의 반복 확인 작업을 비전 AI와 웹으로 덜어 주는 팀</b></p>
+
+현장개발단은 충청권 특화산업 연계 ICT 현장적용 프로젝트에 참여하고 있습니다.
 
 ## 지금 만드는 것
 
